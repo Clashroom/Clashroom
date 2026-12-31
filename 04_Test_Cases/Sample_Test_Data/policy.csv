@@ -1,0 +1,5 @@
+version,category_id,taluka,submitted_utc,department_id,sla_days,due_utc,required_fields,escalation_hours
+V1,C001,Nanded,2026-12-29T00:00:00Z,D001,5,2027-01-03T00:00:00Z,,24|12
+V2,C001,Nanded,2026-12-29T00:00:00Z,D021,4,2027-01-02T00:00:00Z,landmark,24|12
+V3,C001,Nanded,2026-12-29T00:00:00Z,D021,2,2026-12-31T00:00:00Z,landmark|access_blocked,24|12
+V4,C001,Nanded,2026-12-29T00:00:00Z,D021,3,2027-01-01T00:00:00Z,landmark|access_blocked|days_seen,12|6

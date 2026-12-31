@@ -1,0 +1,38 @@
+[
+  {
+    "id": "<ticket-id>",
+    "action": "APPROVE_ROUTING",
+    "note": "Confirmed water desk jurisdiction."
+  },
+  {
+    "id": "<ticket-id>",
+    "action": "REQUEST_INFO",
+    "note": "Which market entrance is affected?"
+  },
+  {
+    "id": "<ticket-id>",
+    "action": "CITIZEN_REPLY_INFO",
+    "comment": "The east gate next to the crossing.",
+    "requestId": "<request-uuid>"
+  },
+  {
+    "id": "<ticket-id>",
+    "action": "RESOLVE_CASE",
+    "resolutionText": "Replaced the pipe seal and checked the crossing for leaks."
+  },
+  {
+    "id": "<ticket-id>",
+    "action": "CITIZEN_CONFIRM_CLOSURE"
+  },
+  {
+    "id": "<ticket-id>",
+    "action": "CITIZEN_FEEDBACK",
+    "score": 8,
+    "comment": "The crossing is dry now."
+  },
+  {
+    "id": "<ticket-id>",
+    "action": "CITIZEN_REOPEN_CASE",
+    "comment": "Water is pooling again after the repair."
+  }
+]

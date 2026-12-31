@@ -1,0 +1,417 @@
+[
+  {
+    "version": "V2",
+    "test_id": "V2-00001",
+    "state": "NEW",
+    "submitted_on": "2026-12-29",
+    "category_id": "C001",
+    "taluka": "Ardhapur",
+    "locality": "Malegaon",
+    "answers": {
+      "landmark": "Library 20"
+    },
+    "expected": {
+      "department": "D021",
+      "webhook": "MOCK-WEBHOOK-D021",
+      "due": "2027-01-02",
+      "review": false,
+      "protect": false,
+      "missing": [],
+      "invalid": [],
+      "evidence": "original",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V2",
+    "test_id": "V2-00043",
+    "state": "OPEN",
+    "submitted_on": "2026-12-26",
+    "category_id": "C003",
+    "taluka": "Degloor",
+    "locality": "Degloor Town",
+    "answers": {
+      "recurring": false
+    },
+    "expected": {
+      "department": "D002",
+      "webhook": "MOCK-WEBHOOK-D002",
+      "due": "2026-12-27",
+      "review": true,
+      "protect": false,
+      "missing": [],
+      "invalid": [],
+      "evidence": "original",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V2",
+    "test_id": "V2-00045",
+    "state": "OPEN",
+    "submitted_on": "2026-12-20",
+    "category_id": "C005",
+    "taluka": "Hadgaon",
+    "locality": "Tamsa",
+    "answers": {
+      "landmark": "Market gate 46"
+    },
+    "expected": {
+      "department": "D002",
+      "webhook": "MOCK-WEBHOOK-D002",
+      "due": "2026-12-21",
+      "review": true,
+      "protect": true,
+      "missing": [],
+      "invalid": [],
+      "evidence": "original",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V2",
+    "test_id": "V2-00046",
+    "state": "OPEN",
+    "submitted_on": "2026-12-19",
+    "category_id": "C006",
+    "taluka": "Himayatnagar",
+    "locality": "Himayatnagar Town",
+    "answers": {},
+    "expected": {
+      "department": "D003",
+      "webhook": "MOCK-WEBHOOK-D003",
+      "due": "2026-12-21",
+      "review": false,
+      "protect": false,
+      "missing": [
+        "affected_sites"
+      ],
+      "invalid": [],
+      "evidence": "original",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V2",
+    "test_id": "V2-00008",
+    "state": "NEW",
+    "submitted_on": "2026-12-29",
+    "category_id": "C008",
+    "taluka": "Kandhar",
+    "locality": "Bahadarpura",
+    "answers": {
+      "impact": "unknown"
+    },
+    "expected": {
+      "department": "D023",
+      "webhook": "MOCK-WEBHOOK-D023",
+      "due": "2026-12-30",
+      "review": false,
+      "protect": false,
+      "missing": [],
+      "invalid": [
+        "impact"
+      ],
+      "evidence": "original",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V3",
+    "test_id": "V3-00002",
+    "state": "NEW",
+    "submitted_on": "2026-12-29",
+    "category_id": "C002",
+    "taluka": "Bhokar",
+    "locality": "Bhokar Town",
+    "answers": {
+      "affected_sites": 366,
+      "access_blocked": true
+    },
+    "expected": {
+      "department": "D001",
+      "webhook": "MOCK-WEBHOOK-D001",
+      "due": "2027-01-05",
+      "review": false,
+      "protect": false,
+      "missing": [],
+      "invalid": [],
+      "evidence": "before_after",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V3",
+    "test_id": "V3-00011",
+    "state": "NEW",
+    "submitted_on": "2026-12-29",
+    "category_id": "C011",
+    "taluka": "Mahur",
+    "locality": "Anjankhed",
+    "answers": {
+      "time_band": "morning",
+      "recurring": "maybe"
+    },
+    "expected": {
+      "department": "D004",
+      "webhook": "MOCK-WEBHOOK-D004",
+      "due": "2026-12-31",
+      "review": true,
+      "protect": false,
+      "missing": [],
+      "invalid": [
+        "recurring"
+      ],
+      "evidence": "officer_note",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V3",
+    "test_id": "V3-00055",
+    "state": "OPEN",
+    "submitted_on": "2026-12-24",
+    "category_id": "C005",
+    "taluka": "Hadgaon",
+    "locality": "Tamsa",
+    "answers": {
+      "recurring": true
+    },
+    "expected": {
+      "department": "D002",
+      "webhook": "MOCK-WEBHOOK-D002",
+      "due": "2026-12-26",
+      "review": true,
+      "protect": true,
+      "missing": [
+        "time_band"
+      ],
+      "invalid": [],
+      "evidence": "officer_note",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V3",
+    "test_id": "V3-00056",
+    "state": "OPEN",
+    "submitted_on": "2026-12-18",
+    "category_id": "C006",
+    "taluka": "Himayatnagar",
+    "locality": "Pathrad",
+    "answers": {
+      "impact": "area"
+    },
+    "expected": {
+      "department": "D003",
+      "webhook": "MOCK-WEBHOOK-D003",
+      "due": "2026-12-20",
+      "review": false,
+      "protect": false,
+      "missing": [
+        "access_blocked"
+      ],
+      "invalid": [],
+      "evidence": "before_after",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V3",
+    "test_id": "V3-00007",
+    "state": "NEW",
+    "submitted_on": "2026-12-29",
+    "category_id": "C007",
+    "taluka": "Himayatnagar",
+    "locality": "Himayatnagar Town",
+    "answers": {
+      "landmark": "",
+      "time_band": "night"
+    },
+    "expected": {
+      "department": "D003",
+      "webhook": "MOCK-WEBHOOK-D003",
+      "due": "2027-01-01",
+      "review": false,
+      "protect": false,
+      "missing": [],
+      "invalid": [
+        "landmark"
+      ],
+      "evidence": "before_after",
+      "hours": [
+        24,
+        12
+      ]
+    }
+  },
+  {
+    "version": "V4",
+    "test_id": "V4-00002",
+    "state": "NEW",
+    "submitted_on": "2026-12-29",
+    "category_id": "C002",
+    "taluka": "Bhokar",
+    "locality": "Kinhi",
+    "answers": {
+      "affected_sites": 87,
+      "days_seen": 258
+    },
+    "expected": {
+      "department": "D001",
+      "webhook": "MOCK-WEBHOOK-D001",
+      "due": "2027-01-05",
+      "review": false,
+      "protect": false,
+      "missing": [],
+      "invalid": [],
+      "evidence": "before_after",
+      "hours": [
+        48,
+        24
+      ]
+    }
+  },
+  {
+    "version": "V4",
+    "test_id": "V4-00066",
+    "state": "OPEN",
+    "submitted_on": "2026-12-23",
+    "category_id": "C006",
+    "taluka": "Himayatnagar",
+    "locality": "Pota",
+    "answers": {
+      "recurring": true
+    },
+    "expected": {
+      "department": "D008",
+      "webhook": "MOCK-WEBHOOK-D008",
+      "due": "2026-12-24",
+      "review": true,
+      "protect": false,
+      "missing": [
+        "access_blocked"
+      ],
+      "invalid": [],
+      "evidence": "before_after",
+      "hours": [
+        48,
+        24
+      ]
+    }
+  },
+  {
+    "version": "V4",
+    "test_id": "V4-00065",
+    "state": "OPEN",
+    "submitted_on": "2026-12-21",
+    "category_id": "C005",
+    "taluka": "Hadgaon",
+    "locality": "Hadgaon Town",
+    "answers": {
+      "time_band": "afternoon"
+    },
+    "expected": {
+      "department": "D002",
+      "webhook": "MOCK-WEBHOOK-D002",
+      "due": "2026-12-23",
+      "review": true,
+      "protect": true,
+      "missing": [
+        "affected_sites"
+      ],
+      "invalid": [],
+      "evidence": "officer_note",
+      "hours": [
+        12,
+        6
+      ]
+    }
+  },
+  {
+    "version": "V4",
+    "test_id": "V4-00064",
+    "state": "OPEN",
+    "submitted_on": "2026-12-23",
+    "category_id": "C004",
+    "taluka": "Dharmabad",
+    "locality": "Babulgaon",
+    "answers": {
+      "impact": "unknown"
+    },
+    "expected": {
+      "department": "D022",
+      "webhook": "MOCK-WEBHOOK-D022",
+      "due": "2026-12-24",
+      "review": false,
+      "protect": false,
+      "missing": [
+        "landmark"
+      ],
+      "invalid": [
+        "impact"
+      ],
+      "evidence": "officer_note",
+      "hours": [
+        48,
+        24
+      ]
+    }
+  },
+  {
+    "version": "V4",
+    "test_id": "V4-00008",
+    "state": "NEW",
+    "submitted_on": "2026-12-29",
+    "category_id": "C008",
+    "taluka": "Kandhar",
+    "locality": "Bahadarpura",
+    "answers": {
+      "channel": "sms",
+      "time_band": "unknown"
+    },
+    "expected": {
+      "department": "D023",
+      "webhook": "MOCK-WEBHOOK-D023",
+      "due": "2026-12-30",
+      "review": false,
+      "protect": false,
+      "missing": [],
+      "invalid": [
+        "time_band"
+      ],
+      "evidence": "before_after",
+      "hours": [
+        12,
+        6
+      ]
+    }
+  }
+]

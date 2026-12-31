@@ -1,0 +1,40 @@
+# Lok Sahay | run from the repository root in a Python virtual environment:
+#   python -m pip install -r Requirements.txt
+# Only the privacy worker is installed by pip here. Its manifest pins Presidio,
+# spaCy and the en_core_web_sm wheel (downloaded from GitHub).
+onnxruntime-gpu[cuda,cudnn]==1.26.0
+nvidia-cublas-cu12>=12.8,<13
+# Local IndicOCR FastAPI server dependencies (CPU-only; keeps GPU VRAM free for Ollama).
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+gguf>=0.10
+numpy>=1.26
+pillow>=10.0
+torch>=2.4
+transformers>=5.7
+presidio-analyzer==2.2.366
+spacy==3.8.21
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+
+
+# System requirements (NOT pip packages)
+# Preview: Git for cloning, Node.js 24 LTS with npm, current browser.
+# API: add PostgreSQL (16+ recommended), CPython 3.13, Ollama and a private
+# writable directory on a filesystem with hard links for encrypted evidence.
+# Standard API launcher: ollama pull qwen3.5:2b
+# Automated intake safety: ollama pull llama-guard3:1b
+# pgvector, CUDA, Meta credentials and a hosted LLM key are not required.
+#
+# JavaScript: run npm ci once in EACH of Backend and Frontend.
+# Backend/package-lock.json: Next 16, React 19, Prisma 6, Zod, LangChain,
+# OpenTelemetry, ONNX Runtime, FFmpeg, sharp, Baileys and TypeScript 5.
+# Frontend/package-lock.json: React 19, Vite 8, React Router 7, Tailwind 4,
+# Motion, TypeScript 7 and oxlint. Do not install these via pip.
+#
+# Optional, separate installs from root; see Installation_Guide.md:
+# -r Backend/scripts/asr/requirements.txt     # NVIDIA worker only; CPU uses Node
+# -r Backend/scripts/ocr/requirements.txt     # local postal OCR + setup.py
+# -r Backend/offline/requirements.txt         # Phoenix bundle; separate environment
+# Model weights, PostgreSQL, application secrets and npm modules are not
+# installed by this file. See Environment_Configuration.md for paths and ports.

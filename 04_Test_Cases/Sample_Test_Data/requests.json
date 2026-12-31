@@ -1,0 +1,119 @@
+{
+  "citizen": {
+    "aadhaar": "000000000001"
+  },
+  "otherCitizen": {
+    "aadhaar": "000000000002"
+  },
+  "invalidCitizen": {
+    "aadhaar": "12345"
+  },
+  "officer": {
+    "officerId": "OFF-NANDED-01",
+    "password": "demo"
+  },
+  "wrongPassword": {
+    "officerId": "OFF-NANDED-01",
+    "password": "not-the-demo-password"
+  },
+  "water": {
+    "description": "A water supply pipe is leaking beside the east market gate. Water is pooling across the crossing.",
+    "categoryId": "C003",
+    "taluka": "Nanded",
+    "locality": "Itwara",
+    "landmark": "East market gate",
+    "language": "en",
+    "priority": "LOW",
+    "protectedFiling": false,
+    "policyVersion": "V1"
+  },
+  "road": {
+    "description": "A deep pothole at the yellow gate has blocked the bus lane for three days.",
+    "categoryId": "C001",
+    "taluka": "Nanded",
+    "locality": "Taroda",
+    "language": "en",
+    "policyVersion": "V1"
+  },
+  "roadV4": {
+    "description": "A deep pothole at the yellow gate has blocked the bus lane for three days.",
+    "categoryId": "C001",
+    "taluka": "Nanded",
+    "locality": "Taroda",
+    "language": "en",
+    "policyVersion": "V4",
+    "landmark": "Yellow gate",
+    "answers": {
+      "access_blocked": true,
+      "days_seen": 3
+    }
+  },
+  "hindi": {
+    "description": "बाज़ार के पास नाली बंद है और सड़क पर पानी जमा हो रहा है।",
+    "categoryId": "C008",
+    "taluka": "Nanded",
+    "locality": "Vazirabad",
+    "language": "hi",
+    "policyVersion": "V1"
+  },
+  "marathi": {
+    "description": "बस थांब्याजवळचा पथदिवा तीन रात्रींपासून बंद आहे. कृपया दुरुस्ती करा.",
+    "categoryId": "C009",
+    "taluka": "Nanded",
+    "locality": "CIDCO",
+    "language": "mr",
+    "policyVersion": "V1"
+  },
+  "protected": {
+    "description": "The water pipe beside the west gate has a persistent leak. Please inspect it.",
+    "categoryId": "C003",
+    "taluka": "Nanded",
+    "locality": "Itwara",
+    "language": "en",
+    "protectedFiling": true
+  },
+  "allegation": {
+    "description": "An official demanded a bribe to repair the leaking water pipe at the gate.",
+    "categoryId": "C003",
+    "taluka": "Nanded",
+    "locality": "Itwara",
+    "language": "en",
+    "protectedFiling": false
+  },
+  "preview": {
+    "description": "Water pipe leak at the gate. Email probe@example.invalid or call 9000000000.",
+    "categoryId": "C003",
+    "taluka": "Nanded",
+    "locality": "Itwara",
+    "landmark": "Market gate"
+  },
+  "short": {
+    "description": "Leak",
+    "categoryId": "C003",
+    "taluka": "Nanded",
+    "locality": "Itwara"
+  },
+  "unknown": {
+    "description": "Water is leaking at the gate.",
+    "categoryId": "C999",
+    "taluka": "Nanded",
+    "locality": "Itwara"
+  },
+  "stale": {
+    "description": "Water is leaking at the gate.",
+    "categoryId": "C003",
+    "taluka": "Nanded",
+    "locality": "Itwara",
+    "policyVersion": "V0"
+  },
+  "callback": {
+    "name": "Demo Resident",
+    "phone": "9000000000",
+    "topic": "Help tracking a sample water request."
+  },
+  "invalidCallback": {
+    "name": "Demo Resident",
+    "phone": "123",
+    "topic": "Synthetic validation test."
+  }
+}
